@@ -1,10 +1,12 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Januar Aditya Pratama | Personal Portfolio</title>
-  <meta name="description" content="Portofolio pribadi Januar Aditya Pratama, siswa SMK Semesta Bumiayu.">
+  <meta name="description" content="Portofolio pribadi Januar Aditya Pratama.">
+
   <style>
     :root {
       --green: #173c32;
@@ -306,7 +308,7 @@
       max-width: 720px;
     }
 
-    /* ACHIEVEMENTS */
+    /* PERJALANAN PRESTASI */
     .achievements {
       background: var(--green);
       color: white;
@@ -317,38 +319,60 @@
     }
 
     .achievements .section-intro {
-      color: rgba(255,255,255,.65);
+      color: rgba(255,255,255,.68);
     }
 
-    .achievement-grid {
+    .journey-list {
+      margin-top: 55px;
+    }
+
+    .journey-item {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 0 50px;
-      margin-top: 50px;
-    }
-
-    .achievement-item {
-      display: flex;
-      gap: 22px;
-      padding: 25px 0;
+      grid-template-columns: 180px 1fr;
+      gap: 45px;
+      padding: 35px 0;
       border-top: 1px solid rgba(255,255,255,.2);
     }
 
-    .achievement-number {
-      font-family: Georgia, serif;
+    .journey-level {
       color: var(--gold);
-      font-size: 27px;
+      font-family: Georgia, serif;
+      font-size: 30px;
     }
 
-    .achievement-item h3 {
-      font-size: 16px;
-      font-weight: 600;
-      margin-bottom: 5px;
+    .journey-level span {
+      display: block;
+      color: rgba(255,255,255,.55);
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      margin-top: 5px;
     }
 
-    .achievement-item p {
-      color: rgba(255,255,255,.6);
-      font-size: 13px;
+    .journey-content h3 {
+      font-family: Georgia, serif;
+      font-size: 23px;
+      font-weight: normal;
+      margin-bottom: 18px;
+    }
+
+    .journey-content ul {
+      list-style: none;
+    }
+
+    .journey-content li {
+      position: relative;
+      padding: 12px 0 12px 22px;
+      color: rgba(255,255,255,.8);
+      font-size: 14px;
+      border-bottom: 1px solid rgba(255,255,255,.1);
+    }
+
+    .journey-content li::before {
+      content: "—";
+      position: absolute;
+      left: 0;
+      color: var(--gold);
     }
 
     /* EDUCATION */
@@ -502,13 +526,10 @@
         height: 360px;
       }
 
-      .experience-item {
+      .experience-item,
+      .journey-item {
         grid-template-columns: 1fr;
-        gap: 10px;
-      }
-
-      .achievement-grid {
-        grid-template-columns: 1fr;
+        gap: 15px;
       }
 
       .skills-grid {
@@ -553,6 +574,7 @@
     <div class="container">
       <nav>
         <a href="#" class="logo">JAP.</a>
+
         <ul class="nav-links">
           <li><a href="#about">Profil</a></li>
           <li><a href="#experience">Organisasi</a></li>
@@ -566,16 +588,20 @@
 
   <main>
 
+    <!-- HERO -->
     <section class="hero">
       <div class="container">
         <div class="hero-content">
           <div class="eyebrow">Personal Portfolio · 2026</div>
+
           <h1>Januar Aditya<br><span>Pratama.</span></h1>
+
           <p>
             Pelajar Manajemen Perkantoran dan Layanan Bisnis
             yang memiliki ketertarikan pada administrasi,
             pengelolaan keuangan, organisasi, dan pengembangan diri.
           </p>
+
           <div class="hero-buttons">
             <a href="#about" class="btn btn-primary">Mengenal Saya</a>
             <a href="#experience" class="btn btn-outline">Lihat Pengalaman</a>
@@ -584,6 +610,7 @@
       </div>
     </section>
 
+    <!-- TENTANG SAYA -->
     <section class="about" id="about">
       <div class="container">
         <div class="about-grid">
@@ -598,26 +625,30 @@
 
           <div class="about-text">
             <div class="section-label">Tentang Saya</div>
-            <h2 class="section-title">Mengenal pribadi di balik perjalanan.</h2>
+
+            <h2 class="section-title">
+              Mengenal pribadi di balik perjalanan.
+            </h2>
 
             <p>
               Perkenalkan, saya Januar Aditya Pratama, biasa dipanggil Adit.
-              Saya merupakan pelajar SMK Semesta Bumiayu pada program keahlian
-              Manajemen Perkantoran dan Layanan Bisnis.
+              Saya merupakan pelajar SMK Semesta Bumiayu pada program
+              keahlian Manajemen Perkantoran dan Layanan Bisnis.
             </p>
 
             <p>
-              Saya tertarik pada dunia administrasi perkantoran, pengelolaan
-              keuangan, dan pelayanan. Melalui kegiatan organisasi dan
-              pengalaman di lingkungan sekolah, saya berusaha mengembangkan
-              kemampuan berkomunikasi, bekerja sama, serta bertanggung jawab
-              terhadap tugas yang diberikan.
+              Saya tertarik pada dunia administrasi perkantoran,
+              pengelolaan keuangan, dan pelayanan. Melalui kegiatan
+              organisasi dan pengalaman di lingkungan sekolah, saya
+              berusaha mengembangkan kemampuan berkomunikasi,
+              bekerja sama, serta bertanggung jawab terhadap tugas
+              yang diberikan.
             </p>
 
             <p>
-              Bagi saya, setiap pengalaman merupakan kesempatan untuk belajar,
-              memperluas wawasan, dan membangun kemampuan yang berguna
-              untuk masa depan.
+              Bagi saya, setiap pengalaman merupakan kesempatan untuk
+              belajar, memperluas wawasan, dan membangun kemampuan
+              yang berguna untuk masa depan.
             </p>
 
             <div class="profile-details">
@@ -625,14 +656,17 @@
                 <small>Tempat, Tanggal Lahir</small>
                 <strong>Brebes, 29 Januari 2010</strong>
               </div>
+
               <div class="detail">
                 <small>Domisili</small>
                 <strong>Tonjong, Kabupaten Brebes</strong>
               </div>
+
               <div class="detail">
                 <small>Sekolah</small>
                 <strong>SMK Semesta Bumiayu</strong>
               </div>
+
               <div class="detail">
                 <small>Program Keahlian</small>
                 <strong>Manajemen Perkantoran dan Layanan Bisnis</strong>
@@ -644,14 +678,20 @@
       </div>
     </section>
 
+    <!-- PENGALAMAN ORGANISASI -->
     <section class="experience" id="experience">
       <div class="container">
+
         <div class="experience-header">
           <div class="section-label">Pengalaman</div>
-          <h2 class="section-title">Organisasi dan tanggung jawab.</h2>
+
+          <h2 class="section-title">
+            Organisasi dan tanggung jawab.
+          </h2>
+
           <p class="section-intro">
-            Beberapa pengalaman organisasi yang menjadi bagian dari proses
-            belajar, bekerja sama, dan mengembangkan tanggung jawab.
+            Beberapa pengalaman organisasi yang menjadi bagian dari
+            proses belajar, bekerja sama, dan mengembangkan tanggung jawab.
           </p>
         </div>
 
@@ -659,14 +699,18 @@
 
           <div class="experience-item">
             <div class="experience-date">2025–2027</div>
+
             <div class="experience-content">
               <h3>Bank Semesta</h3>
+
               <div class="experience-role">
-                Asst. General Manager (2025–2026) · General Manager (2026–2027)
+                Asst. General Manager (2025–2026) ·
+                General Manager (2026–2027)
               </div>
+
               <p>
-                Mengemban amanah di Bank Semesta, unit menabung siswa di
-                SMK Semesta Bumiayu, sebagai Assistant General Manager
+                Mengemban amanah di Bank Semesta, unit menabung siswa
+                di SMK Semesta Bumiayu, sebagai Assistant General Manager
                 periode 2025–2026 dan melanjutkan peran sebagai General
                 Manager periode 2026–2027. Berperan dalam memimpin
                 operasional harian layanan menabung siswa, membimbing
@@ -678,11 +722,15 @@
 
           <div class="experience-item">
             <div class="experience-date">2025–2027</div>
+
             <div class="experience-content">
               <h3>OSIS SMK Semesta Bumiayu</h3>
+
               <div class="experience-role">
-                Anggota Sekbid Pasok · Sekretaris Kegiatan · Koordinator Sekbid Pasok
+                Anggota Sekbid Pasok · Sekretaris Kegiatan ·
+                Koordinator Sekbid Pasok
               </div>
+
               <p>
                 Aktif dalam OSIS Sekbid Pasok, dimulai sebagai anggota
                 periode 2025–2026 dan dipercaya menjadi Koordinator
@@ -699,31 +747,36 @@
 
           <div class="experience-item">
             <div class="experience-date">2026–2027</div>
+
             <div class="experience-content">
               <h3>PIK-R ARUNIKA SKASTA</h3>
+
               <div class="experience-role">Bendahara</div>
+
               <p>
                 Menjadi bagian dari Pusat Informasi dan Konseling Remaja
                 (PIK-R), sebuah wadah yang berfokus pada edukasi,
-                informasi positif, dan dukungan teman sebaya. Bertanggung
-                jawab dalam pencatatan pemasukan dan pengeluaran,
-                penyusunan anggaran kegiatan, serta penyusunan laporan
-                keuangan secara tertib dan transparan.
+                informasi positif, dan dukungan teman sebaya.
+                Bertanggung jawab dalam pencatatan pemasukan dan
+                pengeluaran, penyusunan anggaran kegiatan, serta
+                penyusunan laporan keuangan secara tertib dan transparan.
               </p>
             </div>
           </div>
 
           <div class="experience-item">
             <div class="experience-date">PSMB GEN 12</div>
+
             <div class="experience-content">
               <h3>Marching Band</h3>
+
               <div class="experience-role">Player Tuba</div>
+
               <p>
                 Berpartisipasi sebagai pemain Tuba dalam kegiatan
-                marching band PSMB GEN 12. Mengikuti kompetisi Piala
-                Raja HB Cup di Yogyakarta dan meraih Juara 3 Concert Art.
-                Pengalaman ini melatih kerja sama tim, ketahanan fisik,
-                kepekaan musikal, dan kepercayaan diri saat tampil.
+                marching band PSMB GEN 12. Pengalaman ini melatih
+                kerja sama tim, ketahanan fisik, kepekaan musikal,
+                dan kepercayaan diri saat tampil.
               </p>
             </div>
           </div>
@@ -732,46 +785,79 @@
       </div>
     </section>
 
+    <!-- PERJALANAN PRESTASI -->
     <section class="achievements" id="achievements">
       <div class="container">
-        <div class="section-label">Pencapaian</div>
-        <h2 class="section-title">Perjalanan yang menghasilkan prestasi.</h2>
+
+        <div class="section-label">Perjalanan & Pencapaian</div>
+
+        <h2 class="section-title">
+          Setiap masa punya cerita.
+        </h2>
+
         <p class="section-intro">
-          Beberapa pencapaian yang menjadi pengalaman berharga
-          dalam perjalanan belajar dan berkompetisi.
+          Perjalanan saya tidak hanya tentang pendidikan,
+          tetapi juga pengalaman, kesempatan, dan pencapaian
+          yang menjadi bagian dari proses perkembangan diri.
         </p>
 
-        <div class="achievement-grid">
+        <div class="journey-list">
 
-          <div class="achievement-item">
-            <div class="achievement-number">01</div>
-            <div>
-              <h3>Juara 1 Futsal Liga Pelajar</h3>
-              <p>Tingkat Brebes Selatan</p>
+          <!-- SD -->
+          <div class="journey-item">
+            <div class="journey-level">
+              SD
+              <span>SEKOLAH DASAR</span>
+            </div>
+
+            <div class="journey-content">
+              <h3>Awal Mengenal Pengalaman</h3>
+
+              <ul>
+                <li>
+                  Terpilih menjadi Model Dokter Kecil tingkat Kawedanan.
+                </li>
+              </ul>
             </div>
           </div>
 
-          <div class="achievement-item">
-            <div class="achievement-number">02</div>
-            <div>
-              <h3>Juara 3 Liga AFK Brebes</h3>
-              <p>Kompetisi sepak bola</p>
+          <!-- SMP -->
+          <div class="journey-item">
+            <div class="journey-level">
+              SMP
+              <span>SEKOLAH MENENGAH PERTAMA</span>
+            </div>
+
+            <div class="journey-content">
+              <h3>Belajar Melalui Kompetisi</h3>
+
+              <ul>
+                <li>Juara 1 Futsal Galaxy Sport.</li>
+                <li>Juara 1 Futsal Liga Pelajar Kabupaten Brebes.</li>
+                <li>Juara 3 Futsal Liga AFK Kabupaten Brebes.</li>
+              </ul>
             </div>
           </div>
 
-          <div class="achievement-item">
-            <div class="achievement-number">03</div>
-            <div>
-              <h3>Juara 1 Galaxy Sport</h3>
-              <p>Kompetisi olahraga</p>
+          <!-- SMK -->
+          <div class="journey-item">
+            <div class="journey-level">
+              SMK
+              <span>SEKOLAH MENENGAH KEJURUAN</span>
             </div>
-          </div>
 
-          <div class="achievement-item">
-            <div class="achievement-number">04</div>
-            <div>
-              <h3>Juara 3 Concert Art</h3>
-              <p>Piala Raja HB Cup · Yogyakarta · PSMB GEN 12</p>
+            <div class="journey-content">
+              <h3>Melangkah Lebih Jauh</h3>
+
+              <ul>
+                <li>
+                  Menjadi bagian dari PSMB GEN 12 sebagai pemain Tuba.
+                </li>
+                <li>
+                  Menjuarai Piala Raja HB Cup Divisi Senior Brass
+                  bersama PSMB GEN 12.
+                </li>
+              </ul>
             </div>
           </div>
 
@@ -779,10 +865,15 @@
       </div>
     </section>
 
+    <!-- PENDIDIKAN -->
     <section class="education" id="education">
       <div class="container">
+
         <div class="section-label">Pendidikan</div>
-        <h2 class="section-title">Latar belakang pendidikan.</h2>
+
+        <h2 class="section-title">
+          Latar belakang pendidikan.
+        </h2>
 
         <div class="education-list">
 
@@ -799,7 +890,8 @@
           <div class="education-item">
             <h3>SMK Semesta Bumiayu</h3>
             <p>
-              Manajemen Perkantoran dan Layanan Bisnis (MPLB) · 2025–sekarang
+              Manajemen Perkantoran dan Layanan Bisnis (MPLB) ·
+              2025–sekarang
             </p>
           </div>
 
@@ -807,66 +899,92 @@
       </div>
     </section>
 
+    <!-- KEMAMPUAN -->
     <section class="skills" id="skills">
       <div class="container">
+
         <div class="section-label">Kemampuan</div>
-        <h2 class="section-title">Hal yang terus saya kembangkan.</h2>
+
+        <h2 class="section-title">
+          Hal yang terus saya kembangkan.
+        </h2>
 
         <div class="skills-grid">
 
           <div class="skill-item">
             <h3>Administrasi</h3>
-            <p>Pengelolaan dokumen, pengarsipan, dan pekerjaan administrasi.</p>
+            <p>
+              Pengelolaan dokumen, pengarsipan, dan pekerjaan administrasi.
+            </p>
           </div>
 
           <div class="skill-item">
             <h3>Microsoft Office</h3>
-            <p>Penggunaan Microsoft Word dan Excel untuk kebutuhan perkantoran.</p>
+            <p>
+              Penggunaan Microsoft Word dan Excel untuk kebutuhan perkantoran.
+            </p>
           </div>
 
           <div class="skill-item">
             <h3>Keuangan</h3>
-            <p>Pencatatan transaksi, laporan sederhana, dan administrasi keuangan.</p>
+            <p>
+              Pencatatan transaksi, laporan sederhana, dan administrasi keuangan.
+            </p>
           </div>
 
           <div class="skill-item">
             <h3>Komunikasi</h3>
-            <p>Pelayanan, koordinasi, dan kerja sama dalam sebuah tim.</p>
+            <p>
+              Pelayanan, koordinasi, dan kerja sama dalam sebuah tim.
+            </p>
           </div>
 
         </div>
       </div>
     </section>
 
+    <!-- KONTAK -->
     <section class="contact" id="contact">
       <div class="container">
+
         <div class="section-label">Hubungi Saya</div>
-        <h2 class="section-title">Mari terhubung dan bertukar pengalaman.</h2>
+
+        <h2 class="section-title">
+          Mari terhubung dan bertukar pengalaman.
+        </h2>
+
         <p class="section-intro">
           Terbuka untuk menjalin komunikasi, berbagi pengalaman,
           dan membangun kesempatan baru.
         </p>
 
         <div class="contact-links">
-          <a href="https://www.instagram.com/januaradityapratamaaa/"
-             target="_blank" rel="noopener noreferrer">
+
+          <a
+            href="https://www.instagram.com/januaradityapratamaaa/"
+            target="_blank"
+            rel="noopener noreferrer">
             Instagram
           </a>
 
-          <a href="https://wa.me/6285228504546"
-             target="_blank" rel="noopener noreferrer">
+          <a
+            href="https://wa.me/6285228504546"
+            target="_blank"
+            rel="noopener noreferrer">
             WhatsApp
           </a>
 
           <a href="mailto:">
             Email
           </a>
+
         </div>
       </div>
     </section>
 
   </main>
 
+  <!-- FOOTER -->
   <footer>
     <div class="container">
       <div class="footer-content">
