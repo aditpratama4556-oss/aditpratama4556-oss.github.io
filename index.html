@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Januar Aditya Pratama - Profil Resmi</title>
-    <meta name="description" content="Profil resmi Januar Aditya Pratama, pelajar Manajemen Perkantoran & Layanan Bisnis SMK Semesta Bumiayu, General Manager Bank Semesta, Koordinator Sekbid Pasok OSIS, dan Player Tuba PSMB GEN 12.">
+    <meta name="description" content="Profil resmi Januar Aditya Pratama, pelajar Manajemen Perkantoran & Layanan Bisnis (MPLB) SMK Semesta Bumiayu, General Manager Bank Semesta, Koordinator Sekbid Pasok OSIS, Bendahara PIK-R ARUNIKA SKASTA, dan Player Tuba PSMB GEN 12.">
     <meta name="author" content="Januar Aditya Pratama">
 
     <style>
@@ -89,6 +89,43 @@
         .about-text {
             font-size: 15px;
             color: #334155;
+            margin-bottom: 12px;
+        }
+        .quote-box {
+            background-color: #eff6ff;
+            border-left: 4px solid #1d4ed8;
+            padding: 14px 18px;
+            border-radius: 0 10px 10px 0;
+            margin-top: 14px;
+            font-style: italic;
+            font-weight: 600;
+            color: #0f172a;
+            font-size: 15px;
+        }
+
+        /* Bagian Keahlian Saya */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 14px;
+            margin-bottom: 16px;
+        }
+        .skill-card {
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-top: 3px solid #1d4ed8;
+            border-radius: 10px;
+            padding: 16px;
+        }
+        .skill-card h3 {
+            font-size: 15.5px;
+            font-weight: 700;
+            color: #1d4ed8;
+            margin-bottom: 6px;
+        }
+        .skill-card p {
+            font-size: 14px;
+            color: #475569;
         }
 
         /* Bagian Organisasi & Ekstrakurikuler */
@@ -120,6 +157,19 @@
         .org-desc {
             font-size: 14.5px;
             color: #475569;
+        }
+        .org-desc + .org-desc {
+            margin-top: 8px;
+        }
+        .org-note {
+            background-color: #eff6ff;
+            border: 1px dashed #93c5fd;
+            border-radius: 8px;
+            padding: 10px 12px;
+            font-size: 13.5px;
+            color: #334155;
+            font-style: italic;
+            margin-bottom: 10px;
         }
 
         /* Bagian Rekam Jejak Pendidikan (Gaya Kartu Gelap Beraksen Emas) */
@@ -189,6 +239,14 @@
             font-size: 13.5px;
             font-weight: 600;
         }
+        .contact-info {
+            margin-bottom: 14px;
+            font-size: 14.5px;
+            color: #334155;
+        }
+        .contact-info p {
+            margin-bottom: 4px;
+        }
         .social-links {
             display: flex;
             flex-wrap: wrap;
@@ -206,6 +264,12 @@
         }
         .social-btn:hover {
             background-color: #1d4ed8;
+        }
+        .social-btn--wa {
+            background-color: #16a34a;
+        }
+        .social-btn--wa:hover {
+            background-color: #15803d;
         }
         .footer {
             text-align: center;
@@ -230,10 +294,11 @@
             <div class="header">
                 <img src="https://via.placeholder.com/150" alt="Foto Profil Januar Aditya Pratama" class="avatar">
                 <h1>Januar Aditya Pratama</h1>
-                <p class="subtitle">Manajemen Perkantoran &amp; Layanan Bisnis • SMK Semesta Bumiayu</p>
+                <p class="subtitle">Manajemen Perkantoran dan Layanan Bisnis (MPLB) • SMK Semesta Bumiayu</p>
                 <div class="badges">
                     <span class="badge">General Manager Bank Semesta (2026–2027)</span>
                     <span class="badge">Koordinator Sekbid Pasok OSIS (2026–2027)</span>
+                    <span class="badge">Bendahara PIK-R ARUNIKA SKASTA (2026–2027)</span>
                     <span class="badge">Player Tuba PSMB GEN 12</span>
                 </div>
             </div>
@@ -242,11 +307,45 @@
                 <div class="section">
                     <h2 class="section-title">Tentang Saya</h2>
                     <p class="about-text">
-                        Saya adalah <strong>Januar Aditya Pratama</strong>, pelajar program keahlian
-                        <strong>Manajemen Perkantoran &amp; Layanan Bisnis</strong> di SMK Semesta Bumiayu
-                        (masuk tahun 2025). Aktif memimpin unit menabung siswa di sekolah, mengelola kegiatan
-                        keorganisasian OSIS, serta berkarya bersama tim marching band.
+                        Halo! Saya <strong>Januar Aditya Pratama</strong>, pelajar program keahlian
+                        <strong>Manajemen Perkantoran dan Layanan Bisnis (MPLB)</strong> di SMK Semesta Bumiayu
+                        (masuk tahun 2025). Saya memiliki minat dan keahlian di bidang administrasi perkantoran,
+                        pelayanan tamu, korespondensi, serta administrasi keuangan. Senang membangun komunikasi
+                        yang ramah, rapi, dan profesional.
                     </p>
+                    <p class="about-text">
+                        Aktif memimpin unit menabung siswa di sekolah, mengelola kegiatan keorganisasian OSIS dan
+                        PIK-R, serta berkarya bersama tim marching band.
+                    </p>
+                    <div class="quote-box">
+                        "Belajar, berproses, dan memberi manfaat di setiap ruang yang dipercayakan."
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h2 class="section-title">Keahlian Saya</h2>
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <h3>Front Office</h3>
+                            <p>Menyambut dan melayani tamu dengan ramah, sopan, serta komunikatif untuk memberikan kesan pertama yang baik.</p>
+                        </div>
+                        <div class="skill-card">
+                            <h3>Korespondensi &amp; Surat Menyurat</h3>
+                            <p>Menyusun surat resmi, surat bisnis, maupun pesan formal dengan struktur bahasa yang baik, rapi, dan sesuai standar perkantoran.</p>
+                        </div>
+                        <div class="skill-card">
+                            <h3>Kearsipan &amp; Administrasi Dokumen</h3>
+                            <p>Mengelola, mengelompokkan, dan menyimpan dokumen fisik maupun digital agar tertata rapi dan mudah ditemukan kembali.</p>
+                        </div>
+                        <div class="skill-card">
+                            <h3>Administrasi Keuangan &amp; Laporan</h3>
+                            <p>Membuat rekap pemasukan dan pengeluaran, memeriksa bukti transaksi, serta menyiapkan laporan keuangan sederhana secara teliti menggunakan aplikasi pengolah angka.</p>
+                        </div>
+                        <div class="skill-card">
+                            <h3>Pengoperasian Aplikasi Perkantoran</h3>
+                            <p>Terampil menggunakan Microsoft Word, Excel, dan PowerPoint untuk mengetik naskah, mengolah data administrasi dan keuangan, serta menyiapkan materi presentasi.</p>
+                        </div>
+                    </div>
                 </div>
 
                 <div class="section">
@@ -264,13 +363,27 @@
                         </div>
 
                         <div class="org-card">
-                            <div class="org-role">Anggota Sekbid Pasok (2025–2026) • Koordinator Sekbid Pasok (2026–2027)</div>
+                            <div class="org-role">Anggota Sekbid Pasok &amp; Sekretaris Stand OSKASTA / Acara Wisuda (2025–2026) • Koordinator Sekbid Pasok (2026–2027)</div>
                             <div class="org-name">OSIS SMK Semesta Bumiayu</div>
                             <p class="org-desc">
                                 Aktif sebagai pengurus OSIS SMK Semesta Bumiayu pada bidang Sekbid Pasok, diawali sebagai
                                 Anggota Sekbid Pasok (periode 2025–2026) dan dipercaya menjadi Koordinator Sekbid Pasok
                                 (periode 2026–2027). Berperan dalam mengoordinasikan kebutuhan pasokan, mendukung kelancaran
                                 program kerja OSIS dan kegiatan sekolah, serta menjaga kekompakan tim.
+                            </p>
+                            <p class="org-desc">
+                                Selain itu, pada periode 2025–2026 juga dipercaya sebagai <strong>Sekretaris (Stand OSKASTA &amp; Acara Wisuda)</strong> yang menangani administrasi kesekretariatan, penyusunan surat dan pendataan kebutuhan kegiatan, serta membantu koordinasi dokumen untuk stand OSKASTA dan acara wisuda.
+                            </p>
+                        </div>
+
+                        <div class="org-card">
+                            <div class="org-role">Bendahara (Periode 2026–2027)</div>
+                            <div class="org-name">PIK-R ARUNIKA SKASTA</div>
+                            <div class="org-note">
+                                PIK-R (Pusat Informasi dan Konseling Remaja) adalah wadah kegiatan remaja yang berfokus pada edukasi, informasi positif, serta pendampingan sebaya.
+                            </div>
+                            <p class="org-desc">
+                                Mengelola pencatatan pemasukan dan pengeluaran organisasi, mengatur anggaran kegiatan, serta menyusun laporan keuangan secara tertib dan transparan.
                             </p>
                         </div>
 
@@ -323,14 +436,20 @@
                         <span class="skill-tag">Manajemen Perkantoran &amp; Layanan Bisnis</span>
                         <span class="skill-tag">Pengelolaan Unit Menabung Siswa</span>
                         <span class="skill-tag">Koordinasi &amp; Kepemimpinan OSIS</span>
+                        <span class="skill-tag">Administrasi Keuangan</span>
                         <span class="skill-tag">Marching Band (Tuba)</span>
                     </div>
                 </div>
 
                 <div class="section">
-                    <h2 class="section-title">Tautan &amp; Media Sosial</h2>
+                    <h2 class="section-title">Kontak &amp; Media Sosial</h2>
+                    <div class="contact-info">
+                        <p><strong>Instagram:</strong> @januaradityapratamaaa</p>
+                        <p><strong>Telepon / WhatsApp:</strong> 085228504546</p>
+                    </div>
                     <div class="social-links">
-                        <a href="#" target="_blank" rel="noopener noreferrer" class="social-btn">Instagram</a>
+                        <a href="https://instagram.com/januaradityapratamaaa" target="_blank" rel="noopener noreferrer" class="social-btn">Instagram</a>
+                        <a href="https://wa.me/6285228504546" target="_blank" rel="noopener noreferrer" class="social-btn social-btn--wa">WhatsApp</a>
                         <a href="#" target="_blank" rel="noopener noreferrer" class="social-btn">LinkedIn</a>
                         <a href="#" target="_blank" rel="noopener noreferrer" class="social-btn">Email</a>
                     </div>
