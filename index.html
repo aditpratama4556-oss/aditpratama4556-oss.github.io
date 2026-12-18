@@ -4,370 +4,301 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Januar Aditya Pratama - Profil Resmi</title>
-    <meta name="description" content="Profil resmi Januar Aditya Pratama, pelajar Manajemen Perkantoran & Layanan Bisnis SMK Semesta Bumiayu.">
+    <meta name="description" content="Profil resmi Januar Aditya Pratama, pelajar Manajemen Perkantoran & Layanan Bisnis SMK Semesta Bumiayu, General Manager Bank Semesta, Koordinator Sekbid Pasok OSIS, Bendahara PIK-R ARUNIKA SKASTA, dan Player Tuba PSMB GEN 12.">
     <meta name="author" content="Januar Aditya Pratama">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
-
         body {
-            background-color: #eef2f6;
-            background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
-            background-size: 24px 24px;
+            background-color: #091326;
+            background-image:
+                radial-gradient(circle at 15% 15%, rgba(37, 99, 235, 0.28), transparent 45%),
+                radial-gradient(circle at 85% 80%, rgba(250, 204, 21, 0.12), transparent 40%),
+                linear-gradient(rgba(148, 163, 184, 0.06) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+            background-size: 100% 100%, 100% 100%, 32px 32px, 32px 32px;
+            background-attachment: fixed;
             color: #1e293b;
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
             line-height: 1.65;
-            padding: 32px 16px 56px;
-            -webkit-font-smoothing: antialiased;
+            padding: 28px 16px;
         }
-
         .container {
-            max-width: 920px;
+            max-width: 960px;
             margin: 0 auto;
         }
-
-        .main-card {
-            background: #ffffff;
-            border-radius: 16px;
-            box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
-            border: 1px solid #e2e8f0;
+        .card {
+            background: rgba(255, 255, 255, 0.98);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            border-radius: 18px;
+            box-shadow: 0 20px 45px rgba(2, 6, 23, 0.45);
             overflow: hidden;
         }
-
-        /* Header dengan gradasi biru profesional */
         .header {
-            background: linear-gradient(135deg, #0f2942 0%, #1e4b7a 100%);
+            background:
+                linear-gradient(135deg, rgba(7, 13, 31, 0.94), rgba(29, 78, 216, 0.9)),
+                radial-gradient(circle at top right, rgba(250, 204, 21, 0.22), transparent 55%);
             color: #ffffff;
-            padding: 44px 32px;
-            display: flex;
-            align-items: center;
-            gap: 28px;
+            padding: 44px 28px;
+            text-align: center;
         }
-
         .avatar {
-            width: 120px;
-            height: 120px;
+            width: 128px;
+            height: 128px;
             border-radius: 50%;
+            border: 4px solid #facc15;
             object-fit: cover;
-            object-position: 50% 22%;
-            border: 3px solid rgba(255, 255, 255, 0.85);
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
-            flex-shrink: 0;
-            background-color: #cbd5e1;
+            object-position: 50% 24%;
+            margin-bottom: 16px;
+            background-color: #e2e8f0;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
         }
-
-        .header-info h1 {
-            font-family: 'Plus Jakarta Sans', sans-serif;
+        .header h1 {
             font-size: 28px;
             font-weight: 700;
-            letter-spacing: -0.02em;
             margin-bottom: 6px;
         }
-
-        .header-info .subtitle {
+        .header .subtitle {
             font-size: 15px;
             color: #dbeafe;
-            margin-bottom: 14px;
+            margin-bottom: 16px;
         }
-
         .badges {
             display: flex;
             flex-wrap: wrap;
+            justify-content: center;
             gap: 8px;
         }
-
         .badge {
             background: rgba(255, 255, 255, 0.14);
-            border: 1px solid rgba(255, 255, 255, 0.28);
-            color: #f8fafc;
-            padding: 4px 12px;
-            border-radius: 6px;
+            border: 1px solid rgba(250, 204, 21, 0.45);
+            color: #ffffff;
+            padding: 5px 12px;
+            border-radius: 999px;
             font-size: 12.5px;
             font-weight: 500;
         }
-
-        /* Konten Utama */
         .content {
-            padding: 36px 32px;
+            padding: 32px 28px;
         }
-
         .section {
-            margin-bottom: 36px;
+            margin-bottom: 32px;
         }
-
         .section:last-child {
             margin-bottom: 0;
         }
-
         .section-title {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-size: 18px;
-            font-weight: 700;
-            color: #0f2942;
-            margin-bottom: 18px;
+            font-size: 20px;
+            color: #0f172a;
+            margin-bottom: 16px;
             padding-bottom: 8px;
             border-bottom: 2px solid #e2e8f0;
-            display: flex;
-            align-items: center;
-            gap: 10px;
         }
-
-        .section-title::before {
-            content: "";
-            display: inline-block;
-            width: 4px;
-            height: 18px;
-            background-color: #1e4b7a;
-            border-radius: 2px;
-        }
-
         .about-text {
             font-size: 15px;
             color: #334155;
             margin-bottom: 12px;
         }
-
         .quote-box {
-            margin-top: 16px;
-            background-color: #f8fafc;
-            border-left: 3px solid #1e4b7a;
+            background-color: #eff6ff;
+            border-left: 4px solid #1d4ed8;
             padding: 14px 18px;
-            border-radius: 0 8px 8px 0;
+            border-radius: 0 10px 10px 0;
+            margin-top: 14px;
             font-style: italic;
-            font-weight: 500;
-            color: #1e293b;
-            font-size: 14.5px;
+            font-weight: 600;
+            color: #0f172a;
+            font-size: 15px;
         }
 
-        /* Grid Keahlian (3 Kartu Sejajar) */
+        /* Bagian Keahlian Saya (3 Kartu) */
         .skills-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
-            gap: 16px;
+            gap: 14px;
         }
-
         .skill-card {
             background-color: #f8fafc;
             border: 1px solid #e2e8f0;
+            border-top: 3px solid #1d4ed8;
             border-radius: 10px;
-            padding: 18px;
-            transition: border-color 0.2s ease, transform 0.2s ease;
+            padding: 16px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
         }
-
         .skill-card:hover {
-            border-color: #93c5fd;
             transform: translateY(-2px);
+            box-shadow: 0 6px 14px rgba(15, 23, 42, 0.06);
         }
-
         .skill-card h3 {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-size: 15px;
+            font-size: 15.5px;
             font-weight: 700;
-            color: #0f2942;
+            color: #1d4ed8;
             margin-bottom: 6px;
         }
-
         .skill-card p {
-            font-size: 13.8px;
-            color: #475569;
-            line-height: 1.6;
-        }
-
-        /* Organisasi & Pengalaman */
-        .org-list {
-            display: grid;
-            gap: 14px;
-        }
-
-        .org-card {
-            background-color: #ffffff;
-            border: 1px solid #e2e8f0;
-            border-left: 4px solid #1e4b7a;
-            border-radius: 10px;
-            padding: 18px 20px;
-        }
-
-        .org-top {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-between;
-            align-items: baseline;
-            gap: 8px;
-            margin-bottom: 4px;
-        }
-
-        .org-name {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-size: 16.5px;
-            font-weight: 700;
-            color: #0f172a;
-        }
-
-        .org-period {
-            font-size: 12.5px;
-            font-weight: 600;
-            color: #475569;
-            background-color: #f1f5f9;
-            padding: 3px 10px;
-            border-radius: 999px;
-        }
-
-        .org-role {
-            font-size: 13.5px;
-            font-weight: 600;
-            color: #1e4b7a;
-            margin-bottom: 8px;
-        }
-
-        .org-note {
-            background-color: #f8fafc;
-            border: 1px dashed #cbd5e1;
-            border-radius: 6px;
-            padding: 8px 12px;
-            font-size: 13px;
-            color: #475569;
-            font-style: italic;
-            margin-bottom: 8px;
-        }
-
-        .org-desc {
             font-size: 14px;
             color: #475569;
-            margin-bottom: 6px;
         }
 
-        .org-desc:last-child {
-            margin-bottom: 0;
-        }
-
-        /* Rekam Jejak Pendidikan (Bersih & Menyatu, Tidak Gelap Mencolok) */
-        .edu-grid {
+        /* Bagian Organisasi & Ekstrakurikuler */
+        .org-list {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
             gap: 16px;
         }
+        .org-card {
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-left: 4px solid #1d4ed8;
+            border-radius: 12px;
+            padding: 20px;
+        }
+        .org-role {
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: #1d4ed8;
+            margin-bottom: 4px;
+        }
+        .org-name {
+            font-size: 17px;
+            font-weight: 700;
+            color: #0f172a;
+            margin-bottom: 8px;
+        }
+        .org-desc {
+            font-size: 14.5px;
+            color: #475569;
+        }
+        .org-desc + .org-desc {
+            margin-top: 8px;
+        }
+        .org-note {
+            background-color: #eff6ff;
+            border: 1px dashed #93c5fd;
+            border-radius: 8px;
+            padding: 10px 12px;
+            font-size: 13.5px;
+            color: #334155;
+            font-style: italic;
+            margin-bottom: 10px;
+        }
 
-        .edu-card {
+        /* Rekam Jejak Pendidikan (Gaya Baru: Linimasa Bersih & Menyatu) */
+        .edu-timeline {
+            border-left: 3px solid #cbd5e1;
+            padding-left: 22px;
+            margin-left: 6px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .edu-item {
+            position: relative;
             background-color: #f8fafc;
             border: 1px solid #e2e8f0;
             border-radius: 10px;
-            padding: 18px;
+            padding: 16px 20px;
         }
-
-        .edu-card.active {
-            background-color: #f0f6fc;
+        .edu-item::before {
+            content: "";
+            position: absolute;
+            left: -30px;
+            top: 22px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: #94a3b8;
+            border: 2px solid #ffffff;
+        }
+        .edu-item--active {
+            background-color: #eff6ff;
             border-color: #93c5fd;
         }
-
+        .edu-item--active::before {
+            background-color: #1d4ed8;
+        }
         .edu-year {
             font-size: 12px;
             font-weight: 700;
-            color: #1e4b7a;
+            color: #1d4ed8;
             text-transform: uppercase;
             letter-spacing: 0.04em;
-            margin-bottom: 6px;
+            margin-bottom: 4px;
         }
-
         .edu-school {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-size: 15.5px;
+            font-size: 16.5px;
             font-weight: 700;
             color: #0f172a;
-            margin-bottom: 6px;
-            line-height: 1.35;
+            margin-bottom: 4px;
         }
-
         .edu-desc {
-            font-size: 13.5px;
+            font-size: 14px;
             color: #475569;
-            line-height: 1.6;
         }
 
-        /* Kontak */
-        .contact-wrap {
+        /* Bidang Fokus & Kontak */
+        .skills {
             display: flex;
             flex-wrap: wrap;
-            align-items: center;
-            justify-content: space-between;
-            gap: 16px;
-            background-color: #f8fafc;
-            border: 1px solid #e2e8f0;
-            border-radius: 10px;
-            padding: 18px 20px;
+            gap: 8px;
         }
-
-        .contact-text p {
-            font-size: 14px;
+        .skill-tag {
+            background-color: #eff6ff;
+            color: #1d4ed8;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 13.5px;
+            font-weight: 600;
+        }
+        .contact-info {
+            margin-bottom: 14px;
+            font-size: 14.5px;
             color: #334155;
-            margin-bottom: 2px;
         }
-
+        .contact-info p {
+            margin-bottom: 4px;
+        }
         .social-links {
             display: flex;
             flex-wrap: wrap;
             gap: 10px;
         }
-
-        .btn {
+        .social-btn {
             text-decoration: none;
+            background-color: #0f172a;
+            color: #ffffff;
             padding: 9px 16px;
             border-radius: 8px;
-            font-size: 13.5px;
-            font-weight: 600;
-            transition: opacity 0.2s ease, transform 0.15s ease;
-            display: inline-block;
+            font-size: 14px;
+            font-weight: 500;
+            transition: background-color 0.2s ease;
         }
-
-        .btn:hover {
-            opacity: 0.92;
-            transform: translateY(-1px);
+        .social-btn:hover {
+            background-color: #1d4ed8;
         }
-
-        .btn-ig {
-            background-color: #0f2942;
-            color: #ffffff;
+        .social-btn--wa {
+            background-color: #16a34a;
         }
-
-        .btn-wa {
+        .social-btn--wa:hover {
             background-color: #15803d;
-            color: #ffffff;
         }
-
         .footer {
             text-align: center;
-            padding: 18px;
+            padding: 16px;
             background-color: #f8fafc;
             font-size: 13px;
             color: #64748b;
             border-top: 1px solid #e2e8f0;
         }
 
-        @media (max-width: 760px) {
-            .header {
-                flex-direction: column;
-                text-align: center;
-                padding: 36px 24px;
-            }
-            .badges {
-                justify-content: center;
-            }
-            .content {
-                padding: 28px 20px;
-            }
-            .skills-grid,
-            .edu-grid {
+        @media (max-width: 820px) {
+            .skills-grid {
                 grid-template-columns: 1fr;
-            }
-            .contact-wrap {
-                flex-direction: column;
-                align-items: flex-start;
             }
         }
     </style>
@@ -375,43 +306,39 @@
 <body>
 
     <div class="container">
-        <div class="main-card">
-
-            <header class="header">
+        <div class="card">
+            <div class="header">
                 <img src="Adit Foto depan loby.jpeg" alt="Foto Profil Januar Aditya Pratama" class="avatar">
-                <div class="header-info">
-                    <h1>Januar Aditya Pratama</h1>
-                    <p class="subtitle">Manajemen Perkantoran dan Layanan Bisnis (MPLB) &bull; SMK Semesta Bumiayu</p>
-                    <div class="badges">
-                        <span class="badge">General Manager Bank Semesta</span>
-                        <span class="badge">Koordinator Sekbid Pasok OSIS</span>
-                        <span class="badge">Bendahara PIK-R</span>
-                        <span class="badge">Player Tuba PSMB GEN 12</span>
-                    </div>
+                <h1>Januar Aditya Pratama</h1>
+                <p class="subtitle">Manajemen Perkantoran dan Layanan Bisnis (MPLB) • SMK Semesta Bumiayu</p>
+                <div class="badges">
+                    <span class="badge">General Manager Bank Semesta (2026–2027)</span>
+                    <span class="badge">Koordinator Sekbid Pasok OSIS (2026–2027)</span>
+                    <span class="badge">Bendahara PIK-R ARUNIKA SKASTA (2026–2027)</span>
+                    <span class="badge">Player Tuba PSMB GEN 12</span>
                 </div>
-            </header>
+            </div>
 
             <div class="content">
-
-                <section class="section">
+                <div class="section">
                     <h2 class="section-title">Tentang Saya</h2>
                     <p class="about-text">
                         Halo! Saya <strong>Januar Aditya Pratama</strong>, pelajar program keahlian
-                        <strong>Manajemen Perkantoran dan Layanan Bisnis (MPLB)</strong> di SMK Semesta Bumiayu.
-                        Saya memiliki minat dan keahlian di bidang administrasi perkantoran, pelayanan tamu,
-                        korespondensi, serta administrasi keuangan. Senang membangun komunikasi yang ramah, rapi,
-                        dan profesional.
+                        <strong>Manajemen Perkantoran dan Layanan Bisnis (MPLB)</strong> di SMK Semesta Bumiayu
+                        (masuk tahun 2025). Saya memiliki minat dan keahlian di bidang administrasi perkantoran,
+                        pelayanan tamu, korespondensi, serta administrasi keuangan. Senang membangun komunikasi
+                        yang ramah, rapi, dan profesional.
                     </p>
                     <p class="about-text">
-                        Saat ini aktif memimpin unit menabung siswa di sekolah, mengelola kegiatan keorganisasian
-                        OSIS dan PIK-R, serta berkarya bersama tim marching band.
+                        Aktif memimpin unit menabung siswa di sekolah, mengelola kegiatan keorganisasian OSIS dan
+                        PIK-R, serta berkarya bersama tim marching band.
                     </p>
                     <div class="quote-box">
-                        “Belajar, berproses, dan memberi manfaat di setiap ruang yang dipercayakan.”
+                        "Belajar, berproses, dan memberi manfaat di setiap ruang yang dipercayakan."
                     </div>
-                </section>
+                </div>
 
-                <section class="section">
+                <div class="section">
                     <h2 class="section-title">Keahlian Saya</h2>
                     <div class="skills-grid">
                         <div class="skill-card">
@@ -420,50 +347,46 @@
                         </div>
                         <div class="skill-card">
                             <h3>Administrasi Keuangan &amp; Laporan</h3>
-                            <p>Membuat rekap pemasukan dan pengeluaran, memeriksa bukti transaksi, serta menyiapkan laporan keuangan sederhana secara teliti.</p>
+                            <p>Membuat rekap pemasukan dan pengeluaran, memeriksa bukti transaksi, serta menyiapkan laporan keuangan sederhana secara teliti menggunakan aplikasi pengolah angka.</p>
                         </div>
                         <div class="skill-card">
                             <h3>Pengoperasian Aplikasi Perkantoran</h3>
-                            <p>Terampil menggunakan Microsoft Word, Excel, dan PowerPoint untuk mengetik naskah, mengolah data, dan menyiapkan presentasi.</p>
+                            <p>Terampil menggunakan Microsoft Word, Excel, dan PowerPoint untuk mengetik naskah, mengolah data administrasi dan keuangan, serta menyiapkan materi presentasi.</p>
                         </div>
                     </div>
-                </section>
+                </div>
 
-                <section class="section">
+                <div class="section">
                     <h2 class="section-title">Pengalaman Organisasi &amp; Ekstrakurikuler</h2>
                     <div class="org-list">
-
                         <div class="org-card">
-                            <div class="org-top">
-                                <span class="org-name">Bank Semesta &mdash; SMK Semesta Bumiayu</span>
-                                <span class="org-period">2025 – 2027</span>
-                            </div>
-                            <div class="org-role">Asst. General Manager (2025–2026) &bull; General Manager (2026–2027)</div>
+                            <div class="org-role">Asst. General Manager (2025–2026) • General Manager (2026–2027)</div>
+                            <div class="org-name">Bank Semesta — Unit Menabung SMK Semesta Bumiayu</div>
                             <p class="org-desc">
-                                Mengemban amanah di unit menabung siswa SMK Semesta Bumiayu. Berperan dalam memimpin operasional harian layanan menabung siswa, membimbing kerja tim, serta menjaga ketertiban pencatatan dan kepercayaan warga sekolah.
+                                Mengemban amanah di Bank Semesta, unit menabung siswa di SMK Semesta Bumiayu, sebagai
+                                Assistant General Manager (periode 2025–2026) dan melanjutkan peran sebagai General
+                                Manager (periode 2026–2027). Berperan dalam memimpin operasional harian layanan menabung
+                                siswa, membimbing kerja tim, serta menjaga ketertiban pencatatan dan kepercayaan warga sekolah.
                             </p>
                         </div>
 
                         <div class="org-card">
-                            <div class="org-top">
-                                <span class="org-name">OSIS SMK Semesta Bumiayu</span>
-                                <span class="org-period">2025 – 2027</span>
-                            </div>
-                            <div class="org-role">Anggota Sekbid Pasok (2025–2026) &bull; Koordinator Sekbid Pasok (2026–2027)</div>
+                            <div class="org-role">Anggota Sekbid Pasok &amp; Sekretaris Stand OSKASTA / Acara Wisuda (2025–2026) • Koordinator Sekbid Pasok (2026–2027)</div>
+                            <div class="org-name">OSIS SMK Semesta Bumiayu</div>
                             <p class="org-desc">
-                                Mengoordinasikan kebutuhan pasokan, mendukung kelancaran program kerja OSIS dan kegiatan sekolah, serta menjaga kekompakan tim.
+                                Aktif sebagai pengurus OSIS SMK Semesta Bumiayu pada bidang Sekbid Pasok, diawali sebagai
+                                Anggota Sekbid Pasok (periode 2025–2026) dan dipercaya menjadi Koordinator Sekbid Pasok
+                                (periode 2026–2027). Berperan dalam mengoordinasikan kebutuhan pasokan, mendukung kelancaran
+                                program kerja OSIS dan kegiatan sekolah, serta menjaga kekompakan tim.
                             </p>
                             <p class="org-desc">
-                                Pada periode 2025–2026 juga dipercaya sebagai <strong>Sekretaris (Stand OSKASTA &amp; Acara Wisuda)</strong> yang menangani administrasi kesekretariatan, penyusunan surat dan pendataan kebutuhan kegiatan, serta koordinasi dokumen acara.
+                                Selain itu, pada periode 2025–2026 juga dipercaya sebagai <strong>Sekretaris (Stand OSKASTA &amp; Acara Wisuda)</strong> yang menangani administrasi kesekretariatan, penyusunan surat dan pendataan kebutuhan kegiatan, serta membantu koordinasi dokumen untuk stand OSKASTA dan acara wisuda.
                             </p>
                         </div>
 
                         <div class="org-card">
-                            <div class="org-top">
-                                <span class="org-name">PIK-R ARUNIKA SKASTA</span>
-                                <span class="org-period">2026 – 2027</span>
-                            </div>
-                            <div class="org-role">Bendahara</div>
+                            <div class="org-role">Bendahara (Periode 2026–2027)</div>
+                            <div class="org-name">PIK-R ARUNIKA SKASTA</div>
                             <div class="org-note">
                                 PIK-R (Pusat Informasi dan Konseling Remaja) adalah wadah kegiatan remaja yang berfokus pada edukasi, informasi positif, serta pendampingan sebaya.
                             </div>
@@ -473,68 +396,75 @@
                         </div>
 
                         <div class="org-card">
-                            <div class="org-top">
-                                <span class="org-name">PSMB GEN 12</span>
-                                <span class="org-period">Marching Band</span>
-                            </div>
-                            <div class="org-role">Player Tuba</div>
+                            <div class="org-role">Player Tuba • Marching Band</div>
+                            <div class="org-name">PSMB GEN 12</div>
                             <p class="org-desc">
-                                Turut berpartisipasi dalam ajang Piala Raja HB Cup di Yogyakarta serta berhasil meraih Juara 3 Concert Art, yang melatih kekompakan, ketahanan fisik, kepekaan musikal, dan mental tampil di panggung besar.
+                                Berperan sebagai Player Tuba di PSMB GEN 12 (marching band). Turut berpartisipasi dalam
+                                ajang Piala Raja HB Cup di Yogyakarta serta berhasil meraih Juara 3 Concert Art, yang
+                                melatih kekompakan, ketahanan fisik, kepekaan musikal, dan mental tampil di panggung besar.
                             </p>
                         </div>
-
                     </div>
-                </section>
+                </div>
 
-                <section class="section">
+                <div class="section">
                     <h2 class="section-title">Rekam Jejak Pendidikan</h2>
-                    <div class="edu-grid">
-                        <div class="edu-card">
-                            <div class="edu-year">2016 – 2022</div>
-                            <h3 class="edu-school">SD 07 Dukuhturi</h3>
+                    <div class="edu-timeline">
+                        <div class="edu-item edu-item--active">
+                            <div class="edu-year">2025 – Sekarang • Pendidikan Kejuruan</div>
+                            <h3 class="edu-school">SMK Semesta Bumiayu</h3>
                             <p class="edu-desc">
-                                Membangun fondasi akademik dasar, kedisiplinan, serta pembiasaan nilai-nilai kebersamaan dan tanggung jawab sejak dini.
+                                Mendalami Manajemen Perkantoran &amp; Layanan Bisnis (MPLB), tata kelola organisasi dan administrasi, serta kepemimpinan melalui Bank Semesta dan OSIS.
                             </p>
                         </div>
 
-                        <div class="edu-card">
-                            <div class="edu-year">2022 – 2025</div>
+                        <div class="edu-item">
+                            <div class="edu-year">2022 – 2025 • Pendidikan Menengah</div>
                             <h3 class="edu-school">SMP Islam Ta'alumulhuda Bumiayu</h3>
                             <p class="edu-desc">
                                 Menempa karakter religius, aktif dalam kegiatan siswa di lingkungan sekolah, serta memperluas wawasan sosial dan kerja sama.
                             </p>
                         </div>
 
-                        <div class="edu-card active">
-                            <div class="edu-year">2025 – Sekarang</div>
-                            <h3 class="edu-school">SMK Semesta Bumiayu</h3>
+                        <div class="edu-item">
+                            <div class="edu-year">2016 – 2022 • Pendidikan Dasar</div>
+                            <h3 class="edu-school">SD 07 Dukuhturi</h3>
                             <p class="edu-desc">
-                                Mendalami Manajemen Perkantoran &amp; Layanan Bisnis, tata kelola administrasi, serta kepemimpinan melalui Bank Semesta dan OSIS.
+                                Membangun fondasi akademik dasar, kedisiplinan, serta pembiasaan nilai-nilai kebersamaan dan tanggung jawab sejak dini.
                             </p>
                         </div>
                     </div>
-                </section>
+                </div>
 
-                <section class="section">
-                    <h2 class="section-title">Kontak &amp; Media Sosial</h2>
-                    <div class="contact-wrap">
-                        <div class="contact-text">
-                            <p><strong>Instagram:</strong> @januaradityapratamaaa</p>
-                            <p><strong>Telepon / WhatsApp:</strong> 0852-2850-4546</p>
-                        </div>
-                        <div class="social-links">
-                            <a href="https://instagram.com/januaradityapratamaaa" target="_blank" rel="noopener noreferrer" class="btn btn-ig">Instagram</a>
-                            <a href="https://wa.me/6285228504546" target="_blank" rel="noopener noreferrer" class="btn btn-wa">WhatsApp</a>
-                        </div>
+                <div class="section">
+                    <h2 class="section-title">Bidang Fokus</h2>
+                    <div class="skills">
+                        <span class="skill-tag">Manajemen Perkantoran &amp; Layanan Bisnis</span>
+                        <span class="skill-tag">Pengelolaan Unit Menabung Siswa</span>
+                        <span class="skill-tag">Koordinasi &amp; Kepemimpinan OSIS</span>
+                        <span class="skill-tag">Administrasi Keuangan</span>
+                        <span class="skill-tag">Marching Band (Tuba)</span>
                     </div>
-                </section>
+                </div>
 
+                <div class="section">
+                    <h2 class="section-title">Kontak &amp; Media Sosial</h2>
+                    <div class="contact-info">
+                        <p><strong>Instagram:</strong> @januaradityapratamaaa</p>
+                        <p><strong>Telepon / WhatsApp:</strong> 085228504546</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://instagram.com/januaradityapratamaaa" target="_blank" rel="noopener noreferrer" class="social-btn">Instagram</a>
+                        <a href="https://wa.me/6285228504546" target="_blank" rel="noopener noreferrer" class="social-btn social-btn--wa">WhatsApp</a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="social-btn">LinkedIn</a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="social-btn">Email</a>
+                    </div>
+                </div>
             </div>
 
-            <footer class="footer">
-                &copy; 2026 Januar Aditya Pratama &bull; Profil Digital
-            </footer>
-
+            <div class="footer">
+                &copy; 2026 Januar Aditya Pratama • Profil Digital
+            </div>
         </div>
     </div>
 
