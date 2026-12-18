@@ -1,92 +1,880 @@
-<!-- PENGALAMAN & ORGANISASI -->
-<section class="experience" id="experience">
-  <div class="section-heading">
-    <span>PERJALANAN ORGANISASI</span>
-    <h2>Pengalaman & Organisasi</h2>
-    <p>Pengalaman, tanggung jawab, dan kontribusi dalam organisasi.</p>
-  </div>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Januar Aditya Pratama | Personal Portfolio</title>
+  <meta name="description" content="Portofolio pribadi Januar Aditya Pratama, siswa SMK Semesta Bumiayu.">
+  <style>
+    :root {
+      --green: #173c32;
+      --green-light: #315b4d;
+      --cream: #f6f3eb;
+      --gold: #b89b62;
+      --ink: #252b27;
+      --muted: #777d76;
+      --white: #fff;
+      --line: #deded5;
+    }
 
-  <div class="experience-list">
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-    <!-- BANK SEMESTA -->
-    <div class="exp-card">
-      <div class="exp-period">
-        2025–2026 • 2026–2027
-      </div>
-      <h3>Asst. General Manager (2025–2026) • General Manager (2026–2027)</h3>
-      <h4>Bank Semesta — Unit Menabung SMK Semesta Bumiayu</h4>
-      <p>
-        Mengemban amanah di Bank Semesta, unit menabung siswa
-        di SMK Semesta Bumiayu, sebagai Assistant General Manager
-        (periode 2025–2026) dan melanjutkan peran sebagai General
-        Manager (periode 2026–2027). Berperan dalam memimpin
-        operasional harian layanan menabung siswa, membimbing
-        kerja tim, serta menjaga ketertiban pencatatan dan
-        kepercayaan warga sekolah.
-      </p>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1120px, 88%);
+      margin: auto;
+    }
+
+    /* NAVIGATION */
+    header {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 10;
+      padding: 24px 0;
+      color: white;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-family: Georgia, serif;
+      font-size: 22px;
+      letter-spacing: 1px;
+      font-weight: bold;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 30px;
+      list-style: none;
+      font-size: 13px;
+    }
+
+    .nav-links a {
+      color: rgba(255,255,255,.85);
+      transition: .3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    /* HERO */
+    .hero {
+      min-height: 690px;
+      display: flex;
+      align-items: center;
+      position: relative;
+      color: white;
+      background:
+        linear-gradient(90deg, rgba(12,35,29,.92), rgba(12,35,29,.65), rgba(12,35,29,.35)),
+        url("kantor-bg.png") center/cover no-repeat;
+    }
+
+    .hero-content {
+      max-width: 720px;
+      padding-top: 65px;
+    }
+
+    .eyebrow {
+      color: #d3bd8e;
+      font-size: 12px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 {
+      font-family: Georgia, serif;
+      font-size: clamp(43px, 7vw, 76px);
+      line-height: 1.1;
+      font-weight: normal;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 span {
+      color: #d6c092;
+      font-style: italic;
+    }
+
+    .hero p {
+      max-width: 570px;
+      color: rgba(255,255,255,.82);
+      font-size: 16px;
+      margin-bottom: 34px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      font-size: 13px;
+      letter-spacing: .5px;
+      transition: .3s;
+    }
+
+    .btn-primary {
+      background: var(--gold);
+      color: #1c2d25;
+    }
+
+    .btn-primary:hover {
+      background: white;
+    }
+
+    .btn-outline {
+      border: 1px solid rgba(255,255,255,.6);
+      color: white;
+    }
+
+    .btn-outline:hover {
+      background: white;
+      color: var(--green);
+    }
+
+    /* GENERAL SECTION */
+    section {
+      padding: 100px 0;
+    }
+
+    .section-label {
+      color: var(--gold);
+      font-size: 12px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-family: Georgia, serif;
+      font-size: clamp(32px, 4vw, 46px);
+      font-weight: normal;
+      line-height: 1.2;
+      color: var(--green);
+      margin-bottom: 22px;
+    }
+
+    .section-intro {
+      color: var(--muted);
+      max-width: 650px;
+      font-size: 15px;
+    }
+
+    /* ABOUT */
+    .about {
+      background: var(--cream);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: .85fr 1.15fr;
+      gap: 75px;
+      align-items: center;
+    }
+
+    .photo-frame {
+      position: relative;
+      max-width: 380px;
+      margin: auto;
+    }
+
+    .photo-frame::before {
+      content: "";
+      position: absolute;
+      top: 18px;
+      left: 18px;
+      right: -18px;
+      bottom: -18px;
+      border: 1px solid var(--gold);
+    }
+
+    .profile-photo {
+      width: 100%;
+      height: 440px;
+      object-fit: cover;
+      display: block;
+      position: relative;
+      background: #e4e0d6;
+    }
+
+    .about-text p {
+      color: #646a64;
+      margin-bottom: 17px;
+      font-size: 15px;
+    }
+
+    .profile-details {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-top: 30px;
+      padding-top: 25px;
+      border-top: 1px solid var(--line);
+    }
+
+    .detail small {
+      display: block;
+      color: var(--muted);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .detail strong {
+      display: block;
+      color: var(--green);
+      font-size: 14px;
+      font-weight: 600;
+      margin-top: 4px;
+    }
+
+    /* EXPERIENCE */
+    .experience {
+      background: #fff;
+    }
+
+    .experience-header {
+      margin-bottom: 55px;
+    }
+
+    .experience-list {
+      border-top: 1px solid var(--line);
+    }
+
+    .experience-item {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 45px;
+      padding: 34px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .experience-date {
+      color: var(--gold);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .experience-content h3 {
+      color: var(--green);
+      font-family: Georgia, serif;
+      font-size: 25px;
+      font-weight: normal;
+      margin-bottom: 5px;
+    }
+
+    .experience-role {
+      color: #8a7955;
+      font-size: 13px;
+      margin-bottom: 13px;
+      font-weight: 600;
+    }
+
+    .experience-content p {
+      color: #6e746e;
+      font-size: 14px;
+      max-width: 720px;
+    }
+
+    /* ACHIEVEMENTS */
+    .achievements {
+      background: var(--green);
+      color: white;
+    }
+
+    .achievements .section-title {
+      color: white;
+    }
+
+    .achievements .section-intro {
+      color: rgba(255,255,255,.65);
+    }
+
+    .achievement-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0 50px;
+      margin-top: 50px;
+    }
+
+    .achievement-item {
+      display: flex;
+      gap: 22px;
+      padding: 25px 0;
+      border-top: 1px solid rgba(255,255,255,.2);
+    }
+
+    .achievement-number {
+      font-family: Georgia, serif;
+      color: var(--gold);
+      font-size: 27px;
+    }
+
+    .achievement-item h3 {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+
+    .achievement-item p {
+      color: rgba(255,255,255,.6);
+      font-size: 13px;
+    }
+
+    /* EDUCATION */
+    .education {
+      background: var(--cream);
+    }
+
+    .education-list {
+      margin-top: 45px;
+      max-width: 800px;
+      border-left: 1px solid var(--gold);
+      padding-left: 30px;
+    }
+
+    .education-item {
+      position: relative;
+      padding-bottom: 35px;
+    }
+
+    .education-item::before {
+      content: "";
+      position: absolute;
+      left: -36px;
+      top: 9px;
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    .education-item h3 {
+      color: var(--green);
+      font-family: Georgia, serif;
+      font-size: 21px;
+      font-weight: normal;
+    }
+
+    .education-item p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* SKILLS */
+    .skills {
+      background: #fff;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px;
+      margin-top: 45px;
+    }
+
+    .skill-item {
+      border-top: 2px solid var(--gold);
+      padding-top: 18px;
+    }
+
+    .skill-item h3 {
+      color: var(--green);
+      font-family: Georgia, serif;
+      font-size: 19px;
+      font-weight: normal;
+      margin-bottom: 8px;
+    }
+
+    .skill-item p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* CONTACT */
+    .contact {
+      background: #eae8df;
+      text-align: center;
+    }
+
+    .contact .section-title {
+      max-width: 600px;
+      margin: 0 auto 18px;
+    }
+
+    .contact .section-intro {
+      margin: 0 auto;
+    }
+
+    .contact-links {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+      margin-top: 35px;
+    }
+
+    .contact-links a {
+      color: var(--green);
+      font-size: 14px;
+      border-bottom: 1px solid var(--gold);
+      padding-bottom: 5px;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #102c24;
+      color: rgba(255,255,255,.65);
+      padding: 25px 0;
+      font-size: 12px;
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      header {
+        padding: 18px 0;
+      }
+
+      .nav-links {
+        gap: 13px;
+        font-size: 11px;
+      }
+
+      .logo {
+        font-size: 18px;
+      }
+
+      .hero {
+        min-height: 620px;
+      }
+
+      section {
+        padding: 75px 0;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 55px;
+      }
+
+      .photo-frame {
+        max-width: 300px;
+      }
+
+      .profile-photo {
+        height: 360px;
+      }
+
+      .experience-item {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+
+      .achievement-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .nav-links {
+        gap: 9px;
+        font-size: 10px;
+      }
+
+      .logo {
+        font-size: 15px;
+      }
+
+      .hero h1 {
+        font-size: 43px;
+      }
+
+      .profile-details {
+        grid-template-columns: 1fr;
+      }
+
+      .skills-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px 18px;
+      }
+
+      .footer-content {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#" class="logo">JAP.</a>
+        <ul class="nav-links">
+          <li><a href="#about">Profil</a></li>
+          <li><a href="#experience">Organisasi</a></li>
+          <li><a href="#achievements">Prestasi</a></li>
+          <li><a href="#education">Pendidikan</a></li>
+          <li><a href="#contact">Kontak</a></li>
+        </ul>
+      </nav>
     </div>
+  </header>
 
-    <!-- OSIS -->
-    <div class="exp-card">
-      <div class="exp-period">
-        2025–2026 • 2026–2027
+  <main>
+
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <div class="eyebrow">Personal Portfolio · 2026</div>
+          <h1>Januar Aditya<br><span>Pratama.</span></h1>
+          <p>
+            Pelajar Manajemen Perkantoran dan Layanan Bisnis
+            yang memiliki ketertarikan pada administrasi,
+            pengelolaan keuangan, organisasi, dan pengembangan diri.
+          </p>
+          <div class="hero-buttons">
+            <a href="#about" class="btn btn-primary">Mengenal Saya</a>
+            <a href="#experience" class="btn btn-outline">Lihat Pengalaman</a>
+          </div>
+        </div>
       </div>
-      <h3>Anggota Sekbid Pasok & Sekretaris Stand OSKASTA / Acara Wisuda (2025–2026) • Koordinator Sekbid Pasok (2026–2027)</h3>
-      <h4>OSIS SMK Semesta Bumiayu</h4>
-      <p>
-        Aktif sebagai pengurus OSIS SMK Semesta Bumiayu pada
-        bidang Sekbid Pasok, diawali sebagai Anggota Sekbid
-        Pasok (periode 2025–2026) dan dipercaya menjadi
-        Koordinator Sekbid Pasok (periode 2026–2027).
-        Berperan dalam mengoordinasikan kebutuhan pasokan,
-        mendukung kelancaran program kerja OSIS dan kegiatan
-        sekolah, serta menjaga kekompakan tim.
-      </p>
-      <p>
-        Selain itu, pada periode 2025–2026 juga dipercaya
-        sebagai <strong>Sekretaris (Stand OSKASTA & Acara Wisuda)</strong>
-        yang menangani administrasi kesekretariatan,
-        penyusunan surat dan pendataan kebutuhan kegiatan,
-        serta membantu koordinasi dokumen untuk stand
-        OSKASTA dan acara wisuda.
-      </p>
-    </div>
+    </section>
 
-    <!-- PIK-R -->
-    <div class="exp-card">
-      <div class="exp-period">
-        Periode 2026–2027
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about-grid">
+
+          <div class="photo-frame">
+            <img
+              src="Adit Foto depan loby.jpeg"
+              alt="Foto Januar Aditya Pratama"
+              class="profile-photo"
+            >
+          </div>
+
+          <div class="about-text">
+            <div class="section-label">Tentang Saya</div>
+            <h2 class="section-title">Mengenal pribadi di balik perjalanan.</h2>
+
+            <p>
+              Perkenalkan, saya Januar Aditya Pratama, biasa dipanggil Adit.
+              Saya merupakan pelajar SMK Semesta Bumiayu pada program keahlian
+              Manajemen Perkantoran dan Layanan Bisnis.
+            </p>
+
+            <p>
+              Saya tertarik pada dunia administrasi perkantoran, pengelolaan
+              keuangan, dan pelayanan. Melalui kegiatan organisasi dan
+              pengalaman di lingkungan sekolah, saya berusaha mengembangkan
+              kemampuan berkomunikasi, bekerja sama, serta bertanggung jawab
+              terhadap tugas yang diberikan.
+            </p>
+
+            <p>
+              Bagi saya, setiap pengalaman merupakan kesempatan untuk belajar,
+              memperluas wawasan, dan membangun kemampuan yang berguna
+              untuk masa depan.
+            </p>
+
+            <div class="profile-details">
+              <div class="detail">
+                <small>Tempat, Tanggal Lahir</small>
+                <strong>Brebes, 29 Januari 2010</strong>
+              </div>
+              <div class="detail">
+                <small>Domisili</small>
+                <strong>Tonjong, Kabupaten Brebes</strong>
+              </div>
+              <div class="detail">
+                <small>Sekolah</small>
+                <strong>SMK Semesta Bumiayu</strong>
+              </div>
+              <div class="detail">
+                <small>Program Keahlian</small>
+                <strong>Manajemen Perkantoran dan Layanan Bisnis</strong>
+              </div>
+            </div>
+          </div>
+
+        </div>
       </div>
-      <h3>Bendahara (2026–2027)</h3>
-      <h4>PIK-R ARUNIKA SKASTA</h4>
-      <p class="org-info">
-        PIK-R (Pusat Informasi dan Konseling Remaja) adalah
-        wadah kegiatan remaja yang berfokus pada edukasi,
-        informasi positif, serta pendampingan sebaya.
-      </p>
-      <p>
-        Mengelola pencatatan pemasukan dan pengeluaran
-        organisasi, mengatur anggaran kegiatan, serta
-        menyusun laporan keuangan secara tertib dan transparan.
-      </p>
-    </div>
+    </section>
 
-    <!-- MARCHING BAND -->
-    <div class="exp-card">
-      <div class="exp-period">
-        PSMB GEN 12
+    <section class="experience" id="experience">
+      <div class="container">
+        <div class="experience-header">
+          <div class="section-label">Pengalaman</div>
+          <h2 class="section-title">Organisasi dan tanggung jawab.</h2>
+          <p class="section-intro">
+            Beberapa pengalaman organisasi yang menjadi bagian dari proses
+            belajar, bekerja sama, dan mengembangkan tanggung jawab.
+          </p>
+        </div>
+
+        <div class="experience-list">
+
+          <div class="experience-item">
+            <div class="experience-date">2025–2027</div>
+            <div class="experience-content">
+              <h3>Bank Semesta</h3>
+              <div class="experience-role">
+                Asst. General Manager (2025–2026) · General Manager (2026–2027)
+              </div>
+              <p>
+                Mengemban amanah di Bank Semesta, unit menabung siswa di
+                SMK Semesta Bumiayu, sebagai Assistant General Manager
+                periode 2025–2026 dan melanjutkan peran sebagai General
+                Manager periode 2026–2027. Berperan dalam memimpin
+                operasional harian layanan menabung siswa, membimbing
+                kerja tim, serta menjaga ketertiban pencatatan dan
+                kepercayaan warga sekolah.
+              </p>
+            </div>
+          </div>
+
+          <div class="experience-item">
+            <div class="experience-date">2025–2027</div>
+            <div class="experience-content">
+              <h3>OSIS SMK Semesta Bumiayu</h3>
+              <div class="experience-role">
+                Anggota Sekbid Pasok · Sekretaris Kegiatan · Koordinator Sekbid Pasok
+              </div>
+              <p>
+                Aktif dalam OSIS Sekbid Pasok, dimulai sebagai anggota
+                periode 2025–2026 dan dipercaya menjadi Koordinator
+                Sekbid Pasok periode 2026–2027. Bertugas mengoordinasikan
+                kebutuhan perlengkapan, mendukung program kerja OSIS,
+                serta bekerja sama dalam pelaksanaan kegiatan sekolah.
+                Pada periode 2025–2026 juga dipercaya sebagai Sekretaris
+                Stand OSKASTA dan kegiatan Wisuda, dengan tanggung jawab
+                administrasi, surat-menyurat, pendataan kebutuhan kegiatan,
+                serta koordinasi dokumen.
+              </p>
+            </div>
+          </div>
+
+          <div class="experience-item">
+            <div class="experience-date">2026–2027</div>
+            <div class="experience-content">
+              <h3>PIK-R ARUNIKA SKASTA</h3>
+              <div class="experience-role">Bendahara</div>
+              <p>
+                Menjadi bagian dari Pusat Informasi dan Konseling Remaja
+                (PIK-R), sebuah wadah yang berfokus pada edukasi,
+                informasi positif, dan dukungan teman sebaya. Bertanggung
+                jawab dalam pencatatan pemasukan dan pengeluaran,
+                penyusunan anggaran kegiatan, serta penyusunan laporan
+                keuangan secara tertib dan transparan.
+              </p>
+            </div>
+          </div>
+
+          <div class="experience-item">
+            <div class="experience-date">PSMB GEN 12</div>
+            <div class="experience-content">
+              <h3>Marching Band</h3>
+              <div class="experience-role">Player Tuba</div>
+              <p>
+                Berpartisipasi sebagai pemain Tuba dalam kegiatan
+                marching band PSMB GEN 12. Mengikuti kompetisi Piala
+                Raja HB Cup di Yogyakarta dan meraih Juara 3 Concert Art.
+                Pengalaman ini melatih kerja sama tim, ketahanan fisik,
+                kepekaan musikal, dan kepercayaan diri saat tampil.
+              </p>
+            </div>
+          </div>
+
+        </div>
       </div>
-      <h3>Player Tuba • Marching Band</h3>
-      <h4>PSMB GEN 12</h4>
-      <p>
-        Berperan sebagai Player Tuba di PSMB GEN 12
-        (marching band). Turut berpartisipasi dalam ajang
-        Piala Raja HB Cup di Yogyakarta serta berhasil
-        meraih Juara 3 Concert Art, yang melatih kekompakan,
-        ketahanan fisik, kepekaan musikal, dan mental tampil
-        di panggung besar.
-      </p>
-    </div>
+    </section>
 
-  </div>
-</section>
+    <section class="achievements" id="achievements">
+      <div class="container">
+        <div class="section-label">Pencapaian</div>
+        <h2 class="section-title">Perjalanan yang menghasilkan prestasi.</h2>
+        <p class="section-intro">
+          Beberapa pencapaian yang menjadi pengalaman berharga
+          dalam perjalanan belajar dan berkompetisi.
+        </p>
+
+        <div class="achievement-grid">
+
+          <div class="achievement-item">
+            <div class="achievement-number">01</div>
+            <div>
+              <h3>Juara 1 Futsal Liga Pelajar</h3>
+              <p>Tingkat Brebes Selatan</p>
+            </div>
+          </div>
+
+          <div class="achievement-item">
+            <div class="achievement-number">02</div>
+            <div>
+              <h3>Juara 3 Liga AFK Brebes</h3>
+              <p>Kompetisi sepak bola</p>
+            </div>
+          </div>
+
+          <div class="achievement-item">
+            <div class="achievement-number">03</div>
+            <div>
+              <h3>Juara 1 Galaxy Sport</h3>
+              <p>Kompetisi olahraga</p>
+            </div>
+          </div>
+
+          <div class="achievement-item">
+            <div class="achievement-number">04</div>
+            <div>
+              <h3>Juara 3 Concert Art</h3>
+              <p>Piala Raja HB Cup · Yogyakarta · PSMB GEN 12</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="education" id="education">
+      <div class="container">
+        <div class="section-label">Pendidikan</div>
+        <h2 class="section-title">Latar belakang pendidikan.</h2>
+
+        <div class="education-list">
+
+          <div class="education-item">
+            <h3>SD Dukuhturi 7 Talok</h3>
+            <p>Pendidikan Sekolah Dasar</p>
+          </div>
+
+          <div class="education-item">
+            <h3>SMP Islam Ta’limul Huda Bumiayu</h3>
+            <p>Pendidikan Sekolah Menengah Pertama</p>
+          </div>
+
+          <div class="education-item">
+            <h3>SMK Semesta Bumiayu</h3>
+            <p>
+              Manajemen Perkantoran dan Layanan Bisnis (MPLB) · 2025–sekarang
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="skills" id="skills">
+      <div class="container">
+        <div class="section-label">Kemampuan</div>
+        <h2 class="section-title">Hal yang terus saya kembangkan.</h2>
+
+        <div class="skills-grid">
+
+          <div class="skill-item">
+            <h3>Administrasi</h3>
+            <p>Pengelolaan dokumen, pengarsipan, dan pekerjaan administrasi.</p>
+          </div>
+
+          <div class="skill-item">
+            <h3>Microsoft Office</h3>
+            <p>Penggunaan Microsoft Word dan Excel untuk kebutuhan perkantoran.</p>
+          </div>
+
+          <div class="skill-item">
+            <h3>Keuangan</h3>
+            <p>Pencatatan transaksi, laporan sederhana, dan administrasi keuangan.</p>
+          </div>
+
+          <div class="skill-item">
+            <h3>Komunikasi</h3>
+            <p>Pelayanan, koordinasi, dan kerja sama dalam sebuah tim.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-label">Hubungi Saya</div>
+        <h2 class="section-title">Mari terhubung dan bertukar pengalaman.</h2>
+        <p class="section-intro">
+          Terbuka untuk menjalin komunikasi, berbagi pengalaman,
+          dan membangun kesempatan baru.
+        </p>
+
+        <div class="contact-links">
+          <a href="https://www.instagram.com/januaradityapratamaaa/"
+             target="_blank" rel="noopener noreferrer">
+            Instagram
+          </a>
+
+          <a href="https://wa.me/6285228504546"
+             target="_blank" rel="noopener noreferrer">
+            WhatsApp
+          </a>
+
+          <a href="mailto:">
+            Email
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <span>© 2026 Januar Aditya Pratama.</span>
+        <span>Personal Portfolio · Designed with purpose.</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
