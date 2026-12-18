@@ -4,8 +4,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Januar Aditya Pratama | Personal Portfolio</title>
   <meta name="description" content="Portofolio pribadi Januar Aditya Pratama.">
+  <title>Januar Aditya Pratama | Personal Portfolio</title>
 
   <style>
     :root {
@@ -94,7 +94,12 @@
       position: relative;
       color: white;
       background:
-        linear-gradient(90deg, rgba(12,35,29,.92), rgba(12,35,29,.65), rgba(12,35,29,.35)),
+        linear-gradient(
+          90deg,
+          rgba(12,35,29,.92),
+          rgba(12,35,29,.65),
+          rgba(12,35,29,.35)
+        ),
         url("kantor-bg.png") center/cover no-repeat;
     }
 
@@ -275,16 +280,43 @@
 
     .experience-item {
       display: grid;
-      grid-template-columns: 220px 1fr;
-      gap: 45px;
-      padding: 34px 0;
+      grid-template-columns: 125px 1fr;
+      gap: 35px;
+      padding: 38px 0;
       border-bottom: 1px solid var(--line);
+      transition: padding-left .3s ease;
     }
 
-    .experience-date {
+    .experience-item:hover {
+      padding-left: 10px;
+    }
+
+    .experience-index {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .experience-number {
+      width: 48px;
+      height: 48px;
+      background: var(--green);
+      color: #d6c092;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Georgia, serif;
+      font-size: 20px;
+    }
+
+    .experience-category {
       color: var(--gold);
-      font-size: 13px;
-      font-weight: 600;
+      font-size: 9px;
+      letter-spacing: 1.3px;
+      line-height: 1.6;
+      text-transform: uppercase;
+      max-width: 110px;
     }
 
     .experience-content h3 {
@@ -529,7 +561,16 @@
       .experience-item,
       .journey-item {
         grid-template-columns: 1fr;
-        gap: 15px;
+        gap: 17px;
+      }
+
+      .experience-index {
+        flex-direction: row;
+        align-items: center;
+      }
+
+      .experience-category {
+        max-width: none;
       }
 
       .skills-grid {
@@ -570,6 +611,7 @@
 
 <body>
 
+  <!-- NAVIGATION -->
   <header>
     <div class="container">
       <nav>
@@ -592,9 +634,13 @@
     <section class="hero">
       <div class="container">
         <div class="hero-content">
+
           <div class="eyebrow">Personal Portfolio · 2026</div>
 
-          <h1>Januar Aditya<br><span>Pratama.</span></h1>
+          <h1>
+            Januar Aditya<br>
+            <span>Pratama.</span>
+          </h1>
 
           <p>
             Pelajar Manajemen Perkantoran dan Layanan Bisnis
@@ -606,6 +652,7 @@
             <a href="#about" class="btn btn-primary">Mengenal Saya</a>
             <a href="#experience" class="btn btn-outline">Lihat Pengalaman</a>
           </div>
+
         </div>
       </div>
     </section>
@@ -624,6 +671,7 @@
           </div>
 
           <div class="about-text">
+
             <div class="section-label">Tentang Saya</div>
 
             <h2 class="section-title">
@@ -652,6 +700,7 @@
             </p>
 
             <div class="profile-details">
+
               <div class="detail">
                 <small>Tempat, Tanggal Lahir</small>
                 <strong>Brebes, 29 Januari 2010</strong>
@@ -671,6 +720,7 @@
                 <small>Program Keahlian</small>
                 <strong>Manajemen Perkantoran dan Layanan Bisnis</strong>
               </div>
+
             </div>
           </div>
 
@@ -697,8 +747,15 @@
 
         <div class="experience-list">
 
+          <!-- BANK SEMESTA -->
           <div class="experience-item">
-            <div class="experience-date">2025–2027</div>
+
+            <div class="experience-index">
+              <div class="experience-number">01</div>
+              <div class="experience-category">
+                Kepemimpinan & Keuangan
+              </div>
+            </div>
 
             <div class="experience-content">
               <h3>Bank Semesta</h3>
@@ -718,10 +775,18 @@
                 kepercayaan warga sekolah.
               </p>
             </div>
+
           </div>
 
+          <!-- OSIS -->
           <div class="experience-item">
-            <div class="experience-date">2025–2027</div>
+
+            <div class="experience-index">
+              <div class="experience-number">02</div>
+              <div class="experience-category">
+                Organisasi Sekolah
+              </div>
+            </div>
 
             <div class="experience-content">
               <h3>OSIS SMK Semesta Bumiayu</h3>
@@ -743,15 +808,25 @@
                 serta koordinasi dokumen.
               </p>
             </div>
+
           </div>
 
+          <!-- PIK-R -->
           <div class="experience-item">
-            <div class="experience-date">2026–2027</div>
+
+            <div class="experience-index">
+              <div class="experience-number">03</div>
+              <div class="experience-category">
+                Pengelolaan Keuangan
+              </div>
+            </div>
 
             <div class="experience-content">
               <h3>PIK-R ARUNIKA SKASTA</h3>
 
-              <div class="experience-role">Bendahara</div>
+              <div class="experience-role">
+                Bendahara · Periode 2026–2027
+              </div>
 
               <p>
                 Menjadi bagian dari Pusat Informasi dan Konseling Remaja
@@ -762,15 +837,25 @@
                 penyusunan laporan keuangan secara tertib dan transparan.
               </p>
             </div>
+
           </div>
 
+          <!-- PSMB -->
           <div class="experience-item">
-            <div class="experience-date">PSMB GEN 12</div>
+
+            <div class="experience-index">
+              <div class="experience-number">04</div>
+              <div class="experience-category">
+                Seni & Musik
+              </div>
+            </div>
 
             <div class="experience-content">
-              <h3>Marching Band</h3>
+              <h3>PSMB GEN 12</h3>
 
-              <div class="experience-role">Player Tuba</div>
+              <div class="experience-role">
+                Player Tuba · Marching Band
+              </div>
 
               <p>
                 Berpartisipasi sebagai pemain Tuba dalam kegiatan
@@ -779,6 +864,7 @@
                 dan kepercayaan diri saat tampil.
               </p>
             </div>
+
           </div>
 
         </div>
@@ -805,6 +891,7 @@
 
           <!-- SD -->
           <div class="journey-item">
+
             <div class="journey-level">
               SD
               <span>SEKOLAH DASAR</span>
@@ -819,10 +906,12 @@
                 </li>
               </ul>
             </div>
+
           </div>
 
           <!-- SMP -->
           <div class="journey-item">
+
             <div class="journey-level">
               SMP
               <span>SEKOLAH MENENGAH PERTAMA</span>
@@ -837,10 +926,12 @@
                 <li>Juara 3 Futsal Liga AFK Kabupaten Brebes.</li>
               </ul>
             </div>
+
           </div>
 
           <!-- SMK -->
           <div class="journey-item">
+
             <div class="journey-level">
               SMK
               <span>SEKOLAH MENENGAH KEJURUAN</span>
@@ -859,6 +950,7 @@
                 </li>
               </ul>
             </div>
+
           </div>
 
         </div>
@@ -959,26 +1051,18 @@
         </p>
 
         <div class="contact-links">
-
           <a
-            href="https://www.instagram.com/januaradityapratamaaa/"
+            href="https://www.instagram.com/"
             target="_blank"
             rel="noopener noreferrer">
             Instagram
           </a>
 
-          <a
-            href="https://wa.me/6285228504546"
-            target="_blank"
-            rel="noopener noreferrer">
-            WhatsApp
-          </a>
-
           <a href="mailto:">
             Email
           </a>
-
         </div>
+
       </div>
     </section>
 
